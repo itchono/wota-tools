@@ -3,6 +3,8 @@
 This repository contains a collection of tools useful for wotagei projects. They are designed to help with assembling practice videos and creating long exposures.
 
 ## Light Eater: Long Exposures
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/91010632-e7cd-4c13-bd99-9cfe36bbcafc" />
+
 Light eater is a tool that processes video files to create long exposure images. It extracts frames from the video and merges them together to produce a single image that captures light trails. Useful for creating thumbnails and promo media.
 
 ### Usage
