@@ -13,6 +13,7 @@ dependencies = ["av", "pillow", "numpy", "tqdm"]
 [project.scripts]
 light-eater = "wota_tools.light_eater:main"
 rapid-crow = "wota_tools.rapid_crow:main"
+tthk = "wota_tools.tthk:main"
 
 [build-system]
 requires = ["uv_build>=0.13.12,<0.14.0"]

@@ -37,6 +37,9 @@ Rapid crow is a tool that adjusts the BPM of reference waza videos with a known 
 
 (not built yet)
 
+## TTHK: Video/Audio Synchronization
+TTHK is a tool that overlays an audio track onto a recorded video with the same audio playing in the background. It automatically determines the offset to synchronize the two tracks. Useful for project editing.
+
 # Setup
 Requirements:
 - Python 3.11 or higher
