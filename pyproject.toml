@@ -8,7 +8,7 @@ authors = [
     { name = "Mingde Yin", email = "mingdeyin@gmail.com" }
 ]
 requires-python = ">=3.11"
-dependencies = ["av", "pillow", "numpy", "tqdm", "scipy"]
+dependencies = ["av", "pillow", "matplotlib", "tqdm", "scipy"]
 
 [project.scripts]
 light-eater = "wota_tools.light_eater:main"
