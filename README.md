@@ -40,6 +40,9 @@ Rapid crow is a tool that adjusts the BPM of reference waza videos with a known 
 ## TTHK: Video/Audio Synchronization
 TTHK is a tool that overlays an audio track onto a recorded video with the same audio playing in the background. It automatically determines the offset to synchronize the two tracks. Useful for project editing.
 
+## Muramasa: Slash Your Video Size
+Muramasa re-encodes your video to reduce its size so that you can e.g. upload it to Discord. It uses a two-pass encoding scheme to hit a target file size.
+
 # Setup
 Requirements:
 - Python 3.11 or higher

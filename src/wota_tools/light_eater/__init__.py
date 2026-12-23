@@ -8,16 +8,16 @@ def main() -> None:
     parser = ArgumentParser(
         description="Process a video to create a light eater effect."
     )
-    parser.add_argument("video_path", type=str, help="Path to the input video file.")
+    parser.add_argument("video_path", type=str, help="Path to the input video.")
     parser.add_argument(
         "start_ts",
         type=str,
-        help="Start timestamp in the format 'HH:MM:SS+FF' (+/- FF frame offset).",
+        help="Start timestamp in the format 'HH:MM:SS+FF' (+/- FF frames).",
     )
     parser.add_argument(
         "end_ts",
         type=str,
-        help="End timestamp in the format 'HH:MM:SS+FF' (+/- FF frame offset).",
+        help="End timestamp in the format 'HH:MM:SS+FF' (+/- FF frames).",
     )
     parser.add_argument(
         "--output",

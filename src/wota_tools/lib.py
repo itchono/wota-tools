@@ -1,14 +1,17 @@
 def parse_timestamp(ts: str) -> tuple[int, int]:
     """
-    Parse a timestamp string and return the total number of seconds plus a frame offset.
+    Parse a timestamp string and return the total number of seconds plus a frame
+    offset.
 
-    Parsing works like ffmpeg, which accepts timestamps in the following formats:
+    Parsing works like ffmpeg, which accepts timestamps in the following
+    formats:
     - "HH:MM:SS"
     - "MM:SS"
     - "SS"
 
-    plus the notation "HH:MM:SS+FF" where FF is the number of frames, which will be converted to seconds based on the frame rate.
-    we also allow for a negative sign in front of the frame offset, e.g. "HH:MM:SS-FF".
+    plus the notation "HH:MM:SS+FF" where FF is the number of frames, which will
+    be converted to seconds based on the frame rate. we also allow for a
+    negative sign in front of the frame offset, e.g. "HH:MM:SS-FF".
 
     Args:
         ts (str): Timestamp string

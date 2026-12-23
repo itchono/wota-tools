@@ -22,7 +22,8 @@ def maximum(img_array: npt.NDArray[np.uint8]) -> Image.Image:
     """
     Compute the maximum of a list of images.
 
-    Useful for light trail effect, where you want to keep the brightest pixels from each frame.
+    Useful for light trail effect, where you want to keep the brightest pixels
+    from each frame.
     """
     # ensure input dtype is uint8
     if img_array.dtype != np.uint8:

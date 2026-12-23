@@ -1,5 +1,4 @@
 from pathlib import Path
-from warnings import warn
 
 import av
 import numpy as np
@@ -7,6 +6,8 @@ import numpy.typing as npt
 from tqdm import tqdm
 
 from wota_tools.lib import parse_timestamp
+
+from .. import logger
 
 
 def video_to_frames(
@@ -21,7 +22,8 @@ def video_to_frames(
         end_ts (str): End timestamp in the format "HH:MM:SS".
 
     Returns:
-        np.ndarray: Array of extracted frames as numpy arrays of shape (num_frames, height, width, channels).
+        np.ndarray: Array of extracted frames as numpy arrays of shape
+        (num_frames, height, width, channels).
     """
 
     # seek to the start timestamp
@@ -44,8 +46,10 @@ def video_to_frames(
         # seek to the nearest keyframe before the start timestamp
         container.seek(start_pts, any_frame=False, backward=True, stream=stream)
 
-        # estimate total number of frames to process based on the duration and fps
-        estimated_total_frames = int(np.ceil((end_seconds - start_seconds) * fps))
+        # estimate total number of frames to process based on duration and fps
+        estimated_total_frames = int(
+            np.ceil((end_seconds - start_seconds) * fps)
+        )
 
         pbar = tqdm(total=estimated_total_frames, desc="Extracting frames")
 
@@ -53,7 +57,7 @@ def video_to_frames(
 
         for frame in container.decode(stream):
             if frame.pts is None:
-                warn("Frame has no presentation timestamp (PTS). Skipping frame.")
+                logger.warning("Frame has no PTS. Skipping frame.")
                 continue  # Skip frames without a valid presentation timestamp
 
             if frame.pts < start_pts:
