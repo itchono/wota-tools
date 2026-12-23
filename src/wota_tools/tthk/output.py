@@ -3,7 +3,6 @@ from math import isfinite
 
 import av
 import numpy as np
-from tqdm import tqdm
 
 from .. import logger
 
